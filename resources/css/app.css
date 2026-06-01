@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .img-lazy {
+        content-visibility: auto;
+    }
+}
+
+@layer components {
+    .card-premium {
+        @apply rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-xl transition-all duration-300;
+    }
+    .card-premium:hover {
+        @apply -translate-y-1 border-cyan-500/30 shadow-lg shadow-cyan-500/10;
+    }
+}
